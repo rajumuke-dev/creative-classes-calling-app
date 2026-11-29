@@ -1,6 +1,8 @@
 # 📞 Creative Classes Calling App
 
 [![License: MIT](https://img.shields.io/github/license/rajumuke-dev/creative-classes-calling-app)](LICENSE) [![Platform](https://img.shields.io/badge/platform-Android-lightgrey)](#) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Stars](https://img.shields.io/github/stars/rajumuke-dev/creative-classes-calling-app?style=social)](https://github.com/rajumuke-dev/creative-classes-calling-app)
+[![Forks](https://img.shields.io/github/forks/rajumuke-dev/creative-classes-calling-app)](https://github.com/rajumuke-dev/creative-classes-calling-app/network/members)
+[![Issues](https://img.shields.io/github/issues/rajumuke-dev/creative-classes-calling-app)](https://github.com/rajumuke-dev/creative-classes-calling-app/issues)
 
 Android app for teachers to call parents from an Excel list, record outcomes and share a professional report.
 
@@ -113,3 +115,14 @@ one report has a section (counts and feedback) for each list, with one overall s
 
 ## Contributing and security
 Fork, branch, and open a Pull Request; see [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately per [SECURITY.md](SECURITY.md). Licensed under [MIT](LICENSE).
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#rajumuke-dev/creative-classes-calling-app&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rajumuke-dev/creative-classes-calling-app&type=Date&theme=dark" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rajumuke-dev/creative-classes-calling-app&type=Date" />
+  </picture>
+</a>
+
+If you find this project useful, please ⭐ star the repo, it helps others discover it.
